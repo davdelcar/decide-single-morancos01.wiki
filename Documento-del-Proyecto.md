@@ -1,7 +1,7 @@
 # Indicadores del Proyecto
 | **Miembro**               | **Horas** | **Commits** | **LoC** | **Tests** | **Issues** | **Descripción** |
 |---------------------------|-----------|-------------|---------|-----------|------------|-----------------|
-| Del Hoyo Carcaboso, David | 40        | 45          |         | 7         | 12         | Implementación de votación Si/No y despliegue en Vercel y Supabase               |
+| Del Hoyo Carcaboso, David | 40        | 45          |  320    | 7         | 12         | Implementación de votación Si/No y despliegue en Vercel y Supabase               |
 | Mateo Capilla, Alejandro  | 40        | 21          | 399     | 12        | 10         |                 |
 | Muñoz Prieto, Ángel       | 40        | 17          | 515     | 10        | 9          | Creación de página de bienvenida, implementar inicio de sesión en esta, listado de votaciones abiertas y cerradas para usuarios autenticados y gráficos a las votaciones para visualizar los resultados. (archivo html que contiene javascript)                 |
 | Romero Limón, Jorge       | 40        |             |         |           | 10         | Creación de vista de la lista de censos así como adición de la funcionalidad de importar/exportar censos mediante archivo|
