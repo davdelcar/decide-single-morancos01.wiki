@@ -6,7 +6,7 @@
 | Muñoz Prieto, Ángel       | 40        | 17          | 353     | 10        | 9          | Creación de página de bienvenida, implementar inicio de sesión en esta, listado de votaciones abiertas y cerradas para usuarios autenticados y gráficos a las votaciones para visualizar los resultados. (archivo html que contiene javascript)                 |
 | Romero Limón, Jorge       | 40        | 46          | 245     |  8        | 10         | Creación de vista de la lista de censos así como adición de la funcionalidad de importar/exportar censos mediante archivo|
 | Vázquez Martín, Manuel    | 40        | 21          | 249     | 20        | 10         | Traducción completa de la aplicación tanto en vistas, formularios, modelos al español, inglés y francés. Implementar el registro de usuario a la plataforma. (Líneas de código sin los archivos .po, .mo, .html y migraciones .py)               |
-| Zarandieta Ortiz, David   | 40        |             |         |  8         |            |                 |Implementacion de votaciones con voto en blanco y despliegue en Vercel
+| Zarandieta Ortiz, David   | 40        |             |         |  8         | 6           |  Implementacion de votaciones con voto en blanco y despliegue en Vercel               |
 
 ***
 > * Horas empleadas en el proyecto
