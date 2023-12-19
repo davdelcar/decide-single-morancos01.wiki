@@ -8,14 +8,13 @@
 | Vázquez Martín, Manuel    | 60        | 21          | 466     | 20        | 10         |                 |
 | Zarandieta Ortiz, David   | 60        |             |         |           |            |                 |
 
+***
 > * Horas empleadas en el proyecto
 > * [Commits](https://github.com/davdelcar/decide-single-morancos01/graphs/contributors): solo contar los commits hechos por miembros del equipo, no lo commits previos.
-> * [LoC (líneas de código)](https://github.com/davdelcar/decide-single-morancos01/graphs/contributors): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros.
+> * [LoC (líneas de código)](https://github.com/davdelcar/decide-single-morancos01/graphs/contributors?from=2023-12-10&to=2023-12-19&type=a): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros.
 > * Test: solo contar los test realizados por el equipo nuevos.
 > * [Issues](https://github.com/davdelcar/decide-single-morancos01/issues): solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo.
 > * Descripción de la tarea realizada
-
-***
 
 # Resumen Ejecutivo
 ## Descripción del Sistema
