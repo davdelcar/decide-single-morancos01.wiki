@@ -5,7 +5,7 @@
 | Mateo Capilla, Alejandro  | 60        | 21          | 399     | 12        | 10         |                 |
 | Muñoz Prieto, Ángel       | 60        | 16          | 515     | 10        | 8          |                 |
 | Romero Limón, Jorge       | 60        |             |         |           | 10         | Creación de vista de la lista de censos así como adición de la funcionalidad de importar/exportar censos mediante archivo|
-| Vázquez Martín, Manuel    | 60        | 21          | 466     | 20        | 10         |                 |
+| Vázquez Martín, Manuel    | 60        | 21          | 249     | 20        | 10         |                 |
 | Zarandieta Ortiz, David   | 60        |             |         |           |            |                 |
 
 ***
