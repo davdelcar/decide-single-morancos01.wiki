@@ -5,7 +5,7 @@
 | Mateo Capilla, Alejandro  | 60        | 21          | 399     | 12        | 10         |                 |
 | Muñoz Prieto, Ángel       | 60        | 17          | 515     | 10        | 9          | Creación de página de bienvenida, implementar inicio de sesión en esta, listado de votaciones abiertas y cerradas para usuarios autenticados y gráficos a las votaciones para visualizar los resultados. (archivo html que contiene javascript)                 |
 | Romero Limón, Jorge       | 60        |             |         |           | 10         | Creación de vista de la lista de censos así como adición de la funcionalidad de importar/exportar censos mediante archivo|
-| Vázquez Martín, Manuel    | 60        | 21          | 249     | 20        | 10         |                 |
+| Vázquez Martín, Manuel    | 60        | 21          | 249     | 20        | 10         | Traducción completa de la aplicación tanto en vistas, formularios, modelos al español, inglés y francés. Implementar el registro de usuario a la plataforma. (Líneas de código sin los archivos .po, .mo, .html y migraciones .py)               |
 | Zarandieta Ortiz, David   | 60        |             |         |           |            |                 |
 
 ***
