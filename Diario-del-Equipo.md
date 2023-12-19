@@ -34,4 +34,4 @@
  * Acuerdos:
    * Commit final a rama principal y despliegue
    * Acuerdo para defensa y cierre
->  * Acuerdo de gestión de código
+   * Acuerdo de gestión de código
