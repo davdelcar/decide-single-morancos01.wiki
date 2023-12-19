@@ -22,16 +22,16 @@
 ***
 
 # Actas de Reuniones
-> ## Primera Reunión: 11/12/2023
-> * Asistentes: Todos
-> * Acuerdos:
->   * Reiniciar el proyecto y nuevo fork
->   * Reasignación de tareas
->   * Acuerdo de gestión de código
+## Primera Reunión: 11/12/2023
+ * Asistentes: Todos
+ * Acuerdos:
+   * Reiniciar el proyecto y nuevo fork
+   * Reasignación de tareas
+   * Acuerdo de gestión de código
 
-> ## Segunda Reunión: 19/12/2023
-> * Asistentes: Todos
-> * Acuerdos:
->   * Commit final a rama principal y despliegue
->   * Acuerdo para defensa y cierre
->   * Acuerdo de gestión de código
+## Segunda Reunión: 19/12/2023
+ * Asistentes: Todos
+ * Acuerdos:
+   * Commit final a rama principal y despliegue
+   * Acuerdo para defensa y cierre
+>  * Acuerdo de gestión de código
