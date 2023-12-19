@@ -19,6 +19,17 @@
 
 # Resumen Ejecutivo
 ## Descripción del Sistema
+Nos complace informar sobre el desarrollo exitoso del proyecto "Decide", una aplicación Django que sirve como plataforma de votación electrónica. Se han abordado y mejorado diversos módulos, entre ellos: 'voting', 'census', 'visualizer', 'authentication' y las traducciones.
+
+Para mejorar la experiencia del usuario, se ha implementado una página de bienvenida en la dirección raíz "localhost:8000". Esta página ofrece información detallada sobre los censos del proyecto y, para usuarios con privilegios de administrador, la capacidad de añadir, editar o eliminar censos, así como la posibilidad de importar y exportar censos en formato csv o xlsx. Además, la página de bienvenida facilita el inicio de sesión, permitiendo a los usuarios autenticarse mediante nombre de usuario o correo electrónico, y la opción de registro para nuevos usuarios. Después de iniciar sesión, los usuarios son redirigidos nuevamente a la bienvenida, donde pueden acceder a su perfil, visualizar información personal y cambiar su contraseña según sea necesario.
+
+La página de bienvenida ahora presenta un listado de votaciones abiertas y cerradas, con un botón para participar en las abiertas y visualizar los resultados de las cerradas. Se ha mejorado la presentación de resultados mediante la inclusión de gráficos de pastel y barras.
+
+En el módulo 'voting', se ha introducido un nuevo tipo de pregunta para admitir preguntas de tipo SI/No. En el módulo 'census', se ha agregado la funcionalidad de exportar e importar censos a través de archivos CSV, accesibles desde la mencionada página de bienvenida.
+
+Un logro significativo ha sido la implementación de traducciones completas en inglés, español y francés en toda la aplicación, mejorando la accesibilidad para usuarios de diferentes idiomas.
+
+En cuanto al despliegue, se ha llevado a cabo mediante Vercel, configurado para implementar automáticamente tras cada commit en una URL privada para realizar pruebas y garantizar el correcto funcionamiento del sistema.
 
 ## Visión Global del Proceso de Desarrollo
 
@@ -26,5 +37,16 @@
 Se ha programado utilizando únicamente **Visual Studio Code**.
 
 ## Ejercicio de Registro de Incidencias
+La gestión de incidencias se ha realizado estableciendo
+una división por áera de funcionalidad, con asignaciones
+personales a dichas issues.
+Para llevar a cabo la creación de issues se han definido labels que indicaban
+en que módulo se iba a trabajar, como por ejemplo votación,
+authenticación, etc. La finalidad de estas también ha sido
+mediante la creación de labels,enhacement para la creación de una nueva
+funcionalidad, para las pruebas de estas funcionalidades test,
+bug cuando se han producido errores inesperados
+Adicionalmente, hemos creado un registro de incidencias para 
+aquellas que repercuten en el proyecto.
 
 ##Conclusiones
