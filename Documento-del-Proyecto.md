@@ -53,9 +53,8 @@ Entre esa gestión del código mencionada, se establecieron normas de codificaci
 En cuanto a la gestión de incidencias, como se verá más adelante, tenemos un documento donde recogemos los distintos sucesos que han afectado de alguna forma al curso del proyecto y se ha considerado necesario registrar para tenerlos en cuenta para no repetirlos como errores. Además dentro de cada uno se analiza el impacto que este tiene sobre el proyecto, quien es la persona afectada o responsable, y que fechas tiene tanto de cuándo ocurre como cuando debe ser resuelto o cuando vence, permitiendo así ver el problema desde una perspectiva externa que permite analizar los problemas mejor de cara a la organización del proyecto y la propia prevención de riesgos utilizando esos problemas ya conocidos.
 
 
-
-
 ## Visión Global del Proceso de Desarrollo
+[Informe de metodología](https://github.com/davdelcar/decide-single-morancos01/blob/develop/Informe%20de%20metodolog%C3%ADa.pdf)
 
 ## Entorno de Desarrollo
 Se ha programado utilizando únicamente **Visual Studio Code**.
@@ -72,6 +71,7 @@ funcionalidad, para las pruebas de estas funcionalidades test,
 bug cuando se han producido errores inesperados
 Adicionalmente, hemos creado un registro de incidencias para 
 aquellas que repercuten en el proyecto.
+[Registro de Incidencias](https://github.com/davdelcar/decide-single-morancos01/blob/develop/RegistroDeIncidencias.pdf)
 
 ## Conclusiones
 Uno de los principales logros ha sido la exitosa implementación de nuevas funcionalidades, las cuales han mejorado significativamente la experiencia del usuario y han añadido valor sustancial a la aplicación. La gestión de incidencias ha desempeñado un papel fundamental, asegurando la resolución oportuna de problemas y contribuyendo a un desarrollo fluido.
