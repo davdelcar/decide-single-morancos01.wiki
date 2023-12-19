@@ -49,3 +49,10 @@ Adicionalmente, hemos creado un registro de incidencias para
 aquellas que repercuten en el proyecto.
 
 ## Conclusiones
+Uno de los principales logros ha sido la exitosa implementación de nuevas funcionalidades, las cuales han mejorado significativamente la experiencia del usuario y han añadido valor sustancial a la aplicación. La gestión de incidencias ha desempeñado un papel fundamental, asegurando la resolución oportuna de problemas y contribuyendo a un desarrollo fluido.
+
+La estrategia de despliegue mediante Vercel ha demostrado ser eficaz, proporcionando un proceso de implementación sencillo y rápido. Esto ha permitido llevar a cabo actualizaciones y mejoras de manera ágil, asegurando una disponibilidad continua de la aplicación.
+
+En términos de eficiencia y rendimiento, los incrementos funcionales han sido diseñados y ejecutados para mejorar la calidad y la rapidez de la aplicación.
+
+Como trabajo a futuro se pueden añadir nuevas funcionalidades con sus test respectivos, y explorando nuevas tecnologías se puede mejorar la estrategia de despliegue.
